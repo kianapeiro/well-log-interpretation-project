@@ -1,0 +1,217 @@
+%PDF-1.4
+1 0 obj
+<<
+/Type /Catalog
+/Outlines 2 0 R
+/Pages 3 0 R
+>>
+endobj
+2 0 obj
+<<
+/Type /Outlines
+/Count 0
+>>
+endobj
+3 0 obj
+<<
+/Type /Pages
+/Kids 6 0 R
+/Count 1
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Parent 3 0 R
+/MediaBox [ -19 -19 781 595]
+/Contents 10 0 R
+/Resources 5 0 R
+>>
+endobj
+5 0 obj
+<<
+/ProcSet 7 0 R
+/Font << /F1 8 0 R /F2 9 0 R >>
+>>
+endobj
+6 0 obj
+[ 4 0 R
+]
+endobj
+7 0 obj
+[/PDF /Text]
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Courier
+/Encoding /MacRomanEncoding
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Courier-Bold
+/Encoding /MacRomanEncoding
+>>
+endobj
+10 0 obj
+<<
+/Length 2959
+>>
+stream
+BT
+/F1 10 Tf
+720.0 564.0 Td
+(Page 1) Tj
+-720.0 -12.0 Td
+() Tj
+0 -12.0 Td
+ET
+0.00 536.16 m
+720.00 536.16 l S
+BT 1 0 0 1 0 0 Tm
+/F1 10 Tf
+0 520.16 Td
+( Select       Set      Log  Version  Units      Minimum    Maximum       Mean  Std Dev         Top      Bottom       SR  ) Tj
+0 -12.0 Td
+ET
+0.00 512.16 m
+720.00 512.16 l S
+BT 1 0 0 1 0 0 Tm
+/F1 10 Tf
+0 496.16 Td
+( No      DETERMIN    DEPTH           FEET     8776.5000  8976.0000  8876.2500  57.8072  8776.50000  8976.00000  0.50000  ) Tj
+0 -12.0 Td
+( No      DETERMIN   VSH_GR        2  V/V         0.0911     1.0193     0.2691   0.1148  8776.50000  8976.00000  0.50000  ) Tj
+0 -12.0 Td
+( No      DETERMIN      VSH        2  V/V         0.0911     1.0000     0.2690   0.1145  8776.50000  8976.00000  0.50000  ) Tj
+0 -12.0 Td
+( No      DETERMIN  MTH_VSH        2  ALPHA*8                                            8776.50000  8976.00000  0.50000  ) Tj
+0 -12.0 Td
+ET
+0.00 452.16 m
+0.00 536.16 l S
+BT 1 0 0 1 0 0 Tm
+/F1 10 Tf
+0 448.16 Td
+ET
+720.00 452.16 m
+720.00 536.16 l S
+BT 1 0 0 1 0 0 Tm
+/F1 10 Tf
+0 448.16 Td
+ET
+0.00 452.16 m
+720.00 452.16 l S
+BT 1 0 0 1 0 0 Tm
+/F1 10 Tf
+0 436.16 Td
+ET
+0.00 440.16 m
+702.00 440.16 l S
+BT 1 0 0 1 0 0 Tm
+/F1 10 Tf
+0 424.16 Td
+( Frames  Count  Interpolation  Type    Repeat  Comment                     Source         Date Modified  Userid       ) Tj
+0 -12.0 Td
+ET
+0.00 416.16 m
+702.00 416.16 l S
+BT 1 0 0 1 0 0 Tm
+/F1 10 Tf
+0 400.16 Td
+(    400    400  CONTINUOUS     DOUBLE       1                                      02-May-2021 20:53:21  KIANA PEIRO  ) Tj
+0 -12.0 Td
+(    400    400  CONTINUOUS     REAL         1  VSH from gamma ray          vsh_gr  06-May-2021 12:05:24  KIANA PEIRO  ) Tj
+0 -12.0 Td
+(    400    400  CONTINUOUS     REAL         1  Limited volume of shale     vsh_gr  06-May-2021 12:05:24  KIANA PEIRO  ) Tj
+0 -12.0 Td
+(    400    400  CONTINUOUS     ALPHA        8  Method for volume of shale  vsh_gr  06-May-2021 12:05:24  KIANA PEIRO  ) Tj
+0 -12.0 Td
+ET
+0.00 356.16 m
+0.00 440.16 l S
+BT 1 0 0 1 0 0 Tm
+/F1 10 Tf
+0 352.16 Td
+ET
+702.00 356.16 m
+702.00 440.16 l S
+BT 1 0 0 1 0 0 Tm
+/F1 10 Tf
+0 352.16 Td
+ET
+0.00 356.16 m
+702.00 356.16 l S
+BT 1 0 0 1 0 0 Tm
+/F1 10 Tf
+0 340.16 Td
+ET
+0.00 344.16 m
+330.00 344.16 l S
+BT 1 0 0 1 0 0 Tm
+/F1 10 Tf
+0 328.16 Td
+( Project     Kind  Tool  Run  Pass  Dir.  Exists  Save  ) Tj
+0 -12.0 Td
+ET
+0.00 320.16 m
+330.00 320.16 l S
+BT 1 0 0 1 0 0 Tm
+/F1 10 Tf
+0 304.16 Td
+( AUTproject                               Yes     No    ) Tj
+0 -12.0 Td
+( AUTproject                               No      Yes   ) Tj
+0 -12.0 Td
+( AUTproject                               No      Yes   ) Tj
+0 -12.0 Td
+( AUTproject                               No      Yes   ) Tj
+0 -12.0 Td
+ET
+0.00 260.16 m
+0.00 344.16 l S
+BT 1 0 0 1 0 0 Tm
+/F1 10 Tf
+0 256.16 Td
+ET
+330.00 260.16 m
+330.00 344.16 l S
+BT 1 0 0 1 0 0 Tm
+/F1 10 Tf
+0 256.16 Td
+ET
+0.00 260.16 m
+330.00 260.16 l S
+BT 1 0 0 1 0 0 Tm
+/F1 10 Tf
+0 244.16 Td
+0 -12.0 Td
+() Tj
+0 -12.0 Td
+ET
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000074 00000 n 
+0000000120 00000 n 
+0000000175 00000 n 
+0000000285 00000 n 
+0000000353 00000 n 
+0000000378 00000 n 
+0000000406 00000 n 
+0000000502 00000 n 
+0000000603 00000 n 
+trailer
+<< /Size 11
+/Root 1 0 R
+>>
+startxref
+3614
+%%EOF

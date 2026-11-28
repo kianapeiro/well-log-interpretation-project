@@ -1,0 +1,189 @@
+%PDF-1.4
+1 0 obj
+<<
+/Type /Catalog
+/Outlines 2 0 R
+/Pages 3 0 R
+>>
+endobj
+2 0 obj
+<<
+/Type /Outlines
+/Count 0
+>>
+endobj
+3 0 obj
+<<
+/Type /Pages
+/Kids 6 0 R
+/Count 1
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Parent 3 0 R
+/MediaBox [ -19 -19 781 595]
+/Contents 10 0 R
+/Resources 5 0 R
+>>
+endobj
+5 0 obj
+<<
+/ProcSet 7 0 R
+/Font << /F1 8 0 R /F2 9 0 R >>
+>>
+endobj
+6 0 obj
+[ 4 0 R
+]
+endobj
+7 0 obj
+[/PDF /Text]
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Courier
+/Encoding /MacRomanEncoding
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Courier-Bold
+/Encoding /MacRomanEncoding
+>>
+endobj
+10 0 obj
+<<
+/Length 2568
+>>
+stream
+BT
+/F1 10 Tf
+720.0 564.0 Td
+(Page 1) Tj
+-720.0 -12.0 Td
+() Tj
+0 -12.0 Td
+ET
+0.00 536.16 m
+636.00 536.16 l S
+BT 1 0 0 1 0 0 Tm
+/F1 10 Tf
+0 520.16 Td
+( Location  Mode    Comment                        Unit     Name      All  77%DOL 23%SH9  75.7%SS 24.3%SH9  ) Tj
+0 -12.0 Td
+ET
+0.00 512.16 m
+636.00 512.16 l S
+BT 1 0 0 1 0 0 Tm
+/F1 10 Tf
+0 496.16 Td
+( Interval  In_Out  Option for VSH from gamma ray  ALPHA*8  OPT_GR    Off  LINEAR         LINEAR            ) Tj
+0 -12.0 Td
+( Interval  In_Out  Gamma ray matrix \(clean\)       GAPI     GR_MA     Off  17.29          15.19             ) Tj
+0 -12.0 Td
+( Interval  In_Out  Gamma ray shale                GAPI     GR_SH     Off  40             40                ) Tj
+0 -12.0 Td
+( Interval  In_Out  Option to allow coal logic     LOGICAL  OPT_COAL  Off  No             No                ) Tj
+0 -12.0 Td
+( Log       Input   Gamma ray log                  GAPI     GR        On   GR_COR         GR_COR            ) Tj
+0 -12.0 Td
+( Log       Output  VSH from gamma ray             V/V      VSH_GR    On   VSH_GR         VSH_GR            ) Tj
+0 -12.0 Td
+( Log       Output  Limited volume of shale        V/V      VSH       On   VSH            VSH               ) Tj
+0 -12.0 Td
+ET
+0.00 416.16 m
+0.00 536.16 l S
+BT 1 0 0 1 0 0 Tm
+/F1 10 Tf
+0 412.16 Td
+ET
+636.00 416.16 m
+636.00 536.16 l S
+BT 1 0 0 1 0 0 Tm
+/F1 10 Tf
+0 412.16 Td
+ET
+0.00 416.16 m
+636.00 416.16 l S
+BT 1 0 0 1 0 0 Tm
+/F1 10 Tf
+0 400.16 Td
+ET
+0.00 404.16 m
+432.00 404.16 l S
+BT 1 0 0 1 0 0 Tm
+/F1 10 Tf
+0 388.16 Td
+( 78.6%SS 21.4%SH9  82.9%SS 17.1%SH9  85.7%SS 14.3%SH9  84.3%SS 15.7%SH9  ) Tj
+0 -12.0 Td
+ET
+0.00 380.16 m
+432.00 380.16 l S
+BT 1 0 0 1 0 0 Tm
+/F1 10 Tf
+0 364.16 Td
+( LINEAR            LINEAR            LINEAR            LINEAR            ) Tj
+0 -12.0 Td
+( 13.2              11                9.15              9.71              ) Tj
+0 -12.0 Td
+( 40                40                40                40                ) Tj
+0 -12.0 Td
+( No                No                No                No                ) Tj
+0 -12.0 Td
+( GR_COR            GR_COR            GR_COR            GR_COR            ) Tj
+0 -12.0 Td
+( VSH_GR            VSH_GR            VSH_GR            VSH_GR            ) Tj
+0 -12.0 Td
+( VSH               VSH               VSH               VSH               ) Tj
+0 -12.0 Td
+ET
+0.00 284.16 m
+0.00 404.16 l S
+BT 1 0 0 1 0 0 Tm
+/F1 10 Tf
+0 280.16 Td
+ET
+432.00 284.16 m
+432.00 404.16 l S
+BT 1 0 0 1 0 0 Tm
+/F1 10 Tf
+0 280.16 Td
+ET
+0.00 284.16 m
+432.00 284.16 l S
+BT 1 0 0 1 0 0 Tm
+/F1 10 Tf
+0 268.16 Td
+0 -12.0 Td
+() Tj
+0 -12.0 Td
+ET
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000074 00000 n 
+0000000120 00000 n 
+0000000175 00000 n 
+0000000285 00000 n 
+0000000353 00000 n 
+0000000378 00000 n 
+0000000406 00000 n 
+0000000502 00000 n 
+0000000603 00000 n 
+trailer
+<< /Size 11
+/Root 1 0 R
+>>
+startxref
+3223
+%%EOF

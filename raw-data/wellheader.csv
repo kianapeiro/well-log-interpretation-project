@@ -1,0 +1,14 @@
+,,,,,
+comment,unit,value,,DEPTH (M),INTERVAL
+Top log interval temperature,DEGF,73,,2675,A_I
+Top log interval (MD),METRES,0,,2736,A_II
+Bottom log interval temperature,DEGF,221,,2774,B_I
+Bottom log interval (MD),METRES,4025,,2897,B_II
+Drilling fluid density,LB/G,12.685,,3072,C_I
+Resistivity of mud sample,OHMM,0.108,,3127,C_II
+Mud sample temperature,DEGF,74,,3443.5,TD
+Resistivity of filtrate sample,OHMM,0.055,,,
+Mud filtrate sample temperature,DEGF,73,,,
+Resistivity of mudcake sample,OHMM,0.345,,,
+Mudcake sample temperature,DEGF,73,,,
+Drilling bit size,IN,12.25,,,
