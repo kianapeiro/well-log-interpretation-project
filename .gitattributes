@@ -1,0 +1,3 @@
+# Well-log LAS files are data, not source code
+*.las linguist-vendored
+*.las -linguist-detectable
